@@ -1,0 +1,24 @@
+name: Java readiness gate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Verify repository structure
+        run: bash modules/gate-01-java-dsa/scripts/verify_structure.sh
+      - name: Compile and run tests
+        run: bash modules/gate-01-java-dsa/scripts/test.sh

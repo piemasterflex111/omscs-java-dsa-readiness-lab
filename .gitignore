@@ -1,0 +1,14 @@
+# Java build output
+**/build/
+**/*.class
+
+# Downloaded test tooling
+**/.cache/
+**/lib/*.jar
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
