@@ -12,3 +12,6 @@
 *.iml
 .DS_Store
 Thumbs.db
+
+# SentinelX safe-edit backups
+*.bak.*

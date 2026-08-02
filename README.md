@@ -97,3 +97,13 @@ generated scaffolding.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Degree-plan source of truth
+
+The current auditable ten-course planning baseline is maintained in:
+
+- [`docs/OMSCS_COURSE_PLAN_CONTRACT.md`](docs/OMSCS_COURSE_PLAN_CONTRACT.md)
+- [`docs/omscs-course-plan.yaml`](docs/omscs-course-plan.yaml)
+- [`docs/COURSE_PLAN_CHANGELOG.md`](docs/COURSE_PLAN_CHANGELOG.md)
+
+Course substitutions require a dated change record, official-source verification, owner approval, a contract-version update, and a Git commit.

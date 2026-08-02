@@ -1,0 +1,88 @@
+contract:
+  id: OMSCS-PLAN-2026-08-02-v1.0
+  owner: Payam Adloo
+  effective_date: 2026-08-02
+  status: approved_planning_baseline
+  program: Georgia Tech OMSCS
+  specialization: Artificial Intelligence
+  target_entry_term: Spring 2027
+  credits_required: 30
+  planned_courses: 10
+  official_sources_checked:
+    - https://omscs.gatech.edu/degree-requirements
+    - https://omscs.gatech.edu/current-courses
+    - https://omscs.gatech.edu/specialization-artificial-intelligence-formerly-interactive-intelligence
+
+courses:
+  - order: 1
+    code: CS 6250
+    title: Computer Networks
+    allocation: free_elective
+    status: planned
+    readiness_gate: network_foundations
+  - order: 2
+    code: CS 6300
+    title: Software Development Process
+    allocation: ai_algorithms_and_design
+    status: planned
+    readiness_gate: java_oop
+  - order: 3
+    code: CS 6400
+    title: Database Systems Concepts and Design
+    allocation: free_elective
+    status: planned
+    readiness_gate: programming_git_teamwork
+  - order: 4
+    code: CS 6200
+    title: Graduate Introduction to Operating Systems
+    allocation: free_elective
+    status: planned
+    readiness_gate: c_cpp_linux_systems
+  - order: 5
+    code: CS 6515
+    title: Introduction to Graduate Algorithms
+    allocation: free_elective
+    status: planned
+    readiness_gate: undergraduate_algorithms_discrete_proofs
+  - order: 6
+    code: CS 6601
+    title: Artificial Intelligence
+    allocation: ai_core
+    status: planned
+    readiness_gate: algorithms_math_python
+  - order: 7
+    code: CS 7641
+    title: Machine Learning
+    allocation: ai_core
+    status: planned
+    readiness_gate: math_python_evaluation
+  - order: 8
+    code: CS 7210
+    title: Distributed Computing
+    allocation: free_elective
+    status: planned_high_readiness_gate
+    readiness_gate: graduate_systems_or_networking
+    fallback: CS 6310 Software Architecture and Design
+  - order: 9
+    code: CS 7650
+    title: Natural Language
+    allocation: ai_elective_excess_core
+    status: planned
+    readiness_gate: python_data_structures_ai_or_ml
+  - order: 10
+    code: CS 7643
+    title: Deep Learning
+    allocation: ai_elective_excess_core
+    status: planned
+    readiness_gate: machine_learning_math_python
+
+change_control:
+  silent_substitutions_allowed: false
+  required_artifacts:
+    - dated_changelog_entry
+    - official_source
+    - specialization_impact_analysis
+    - prerequisite_and_workload_analysis
+    - owner_approval
+    - contract_version_increment
+    - git_commit
